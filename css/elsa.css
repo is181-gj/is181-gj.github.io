@@ -1,0 +1,111 @@
+/* Reset some default spacing */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Pink + purple gradient background */
+    background: linear-gradient(135deg, #fbc2eb, #a18cd1);
+
+    color: #333;
+}
+
+/* Make all text italic */
+
+p, li, td {
+    font-style: italic;
+     font-family: 'Quicksand', sans-serif;
+}
+
+/* Headings → pretty handwritten vibe */
+h1, h3 {
+    font-family: 'Dancing Script', cursive;
+}
+
+/* Headings styling */
+h1 {
+    text-align: center;
+    color: #6a0dad;
+    text-shadow: 2px 2px 5px #ffffff;
+    transition: transform 0.3s ease;
+}
+
+h1:hover {
+    transform: scale(1.05);
+}
+
+/* Paragraphs */
+p {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 30px;
+}
+
+/* Table styling */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #ffffffaa;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #ff9a9e;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Images */
+img {
+    border-radius: 20px;
+    transition: transform 0.5s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 15px #ff69c6;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #6a0dad;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ff69b4;
+}
+
+/* Sparkle effect using emoji */
+body::after {
+    content: "✨ 💖 🌸 ✨ 💕";
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 20px;
+    opacity: 0.6;
+}
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(128, 0, 0);
+    color: white;
+    cursor: pointer;
+}

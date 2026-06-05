@@ -1,0 +1,148 @@
+
+
+hr,ol,ul{
+	color:#00eeee;
+}
+
+h1,h2,h3,h4,p,label,td,th,li{
+	font-family:sans-serif;
+	color:#00eeee;
+}
+.main-list-div{
+	text-align:center;
+}
+.list-class{
+	display:inline-block;
+	list-style-position:inside;
+	text-align:left;
+	
+}
+body{
+	background-color:black;
+	margin: 0;
+	padding: 0;
+}
+
+nav.navbar {
+	background: rgba(0, 14, 20, 0.95);
+	color: #00eeee;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 34px 34px;
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+nav.navbar .nav-brand {
+	font-size: 1.7rem;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+}
+
+nav.navbar .nav-links {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 18px;
+}
+
+nav.navbar .nav-links li {
+	display: inline-block;
+}
+
+nav.navbar .nav-links a {
+	color: #00eeee;
+	text-decoration: none;
+	font-size: 1.5rem;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+
+nav.navbar .nav-links a:hover,
+nav.navbar .nav-links a:focus {
+	color: #ffffff;
+	transform: translateY(-1px);
+}
+
+section {
+	max-width: 900px;
+	margin: 30px auto;
+	padding: 24px 20px;
+	background: rgba(1, 13, 50, 0.95);
+	border: 1px solid rgba(0, 238, 238, 0.15);
+	border-radius: 15px;
+}
+
+section#about {
+	padding-top: 16px;
+	background: rgba(5, 25, 68, 0.95);
+}
+
+section#skills {
+	background: rgba(8, 33, 81, 0.95);
+}
+
+section#education {
+	background: rgba(12, 42, 94, 0.95);
+}
+
+section#hobbies {
+	background: rgba(16, 52, 107, 0.95);
+}
+
+section#contact {
+	background: rgba(20, 62, 120, 0.95);
+}
+
+section:hover{
+	background:black;
+}
+
+
+img{
+	border-radius:16px;
+	border: solid 2px #00eeee;
+}
+
+table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: 16px;
+	overflow: hidden;
+	box-shadow: 0 0 20px rgba(0, 255, 238, 0.1);
+	margin: 16px 0;
+}
+
+table th,
+table td {
+	padding: 12px 16px;
+	border-bottom: 1px solid rgba(0, 238, 238, 0.25);
+}
+
+table th {
+	background: rgba(0, 238, 238, 0.08);
+	color: #00eeee;
+	text-align: left;
+}
+
+table tr:last-child td {
+	border-bottom: none;
+}
+
+hr{
+	border: none;
+	height: 1.5px;
+	background: linear-gradient(to right, transparent, #00ffff, transparent);
+	box-shadow:
+		0 0 8px #00ffcc,
+		0 0 15px #00ffcc,
+		0 0 10px rgba(0, 255, 225, 2);
+	display: block;
+	width: 100%;
+	margin: 25px auto;
+	max-width: 100%;
+}

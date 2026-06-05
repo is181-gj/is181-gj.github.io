@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background: radial-gradient(circle at top, #102a4b 0%, #0b1320 100%);
+    color: #d0e8ff;
+}
+
+button{
+    background-color:#00ccdd;
+    border-radius:16px;
+    border:none;
+    padding:15px;
+    color:white;
+}
+button:hover{
+    background-color:#00ee00;
+}
+
+input{
+    border-radius:15px;
+    border:none;
+    padding:15px;
+}
+
+nav.navbar {
+    background: rgba(4, 35, 75, 0.95);
+    border-radius: 0 0 16px 16px;
+    padding: 16px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+nav.navbar a {
+    color: #90d8ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+nav.navbar a:hover,
+nav.navbar a:focus {
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.page-container {
+    max-width: 1000px;
+    margin: 24px auto 40px;
+    padding: 0 16px;
+}
+
+.section-box {
+    background: rgba(5, 28, 64, 0.9);
+    border: 1px solid rgba(144, 216, 255, 0.16);
+    border-radius: 15px;
+    padding: 26px;
+    margin: 24px 0;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.section-box h3 {
+    margin-top: 0;
+    color: #aad8ff;
+    letter-spacing: 0.04em;
+}
+
+.section-box p {
+    line-height: 1.7;
+    color: #d8efff;
+}
+
+.section-box hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #7fc8ff, transparent);
+    margin: 18px 0;
+}
+
+img.featured {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 18px;
+    border: 2px solid rgba(127, 200, 255, 0.25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 720px) {
+    nav.navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+}

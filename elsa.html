@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elsa's Webpage</title>
+    <link rel="stylesheet" href="css/elsa.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <script src="js/elsa.js" defer></script>
+    <h1>PERSONAL INFORMATION</h1>
+    <h3>Name: Elsa Shelukindo</h3>
+    <p>I am a Tanzanian student at The University of Dar-es-Salaam,majoring in Computer Science.
+    <p>I am 20 years old and I
+        have a passion for front end development ,music and performing arts. </p>
+    </p>
+    <h1>SKILLS</h1>
+    <ol>
+        <li onclick="toggleProgramming()" style="cursor:pointer;">
+            Programming
+            <ul id="programmingList">
+                <li>C++</li>
+                <li>C</li>
+                <li>HTML and Javascript</li>
+            </ul>
+        </li>
+        <li>Problem Solving in Computer Science</li>
+        <li>Microsoft office/documentation tools</li>
+        <li>Public Speaking</li>
+        <li>Communication skills</li>
+        <li>Leadership skills</li>
+        <li>Creativity</li>
+
+    </ol>
+    <h3>Achievements</h3>
+    <ul>
+        <li>Awarded best public speaker at Advanced level graduation ceremony.</li>
+        <li>Awarded for outstanding leadership at Advanced level graduation ceremony.</li>
+        <li>Received scholarship for academic excellence in PMC.</li>
+        <li>Received scholarship for academic excellence in Advanced level.</li>
+    </ul>
+    <h1>EDUCATION</h1>
+    <table border="1">
+        <tr>
+            <th>Level</th>
+            <th>School</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td>Advanced Level Certificate(A-level)</td>
+            <td>Ahmes High School</td>
+            <td>2023-2025</td>
+        </tr>
+        <tr>
+            <td>Ordinary level(O-level)</td>
+            <td>Centennial Christian Seminary</td>
+            <td>2019-2022</td>
+        </tr>
+        <tr>
+            <td>Primary </td>
+            <td>Libermann pre &primary school</td>
+            <td>2012-2018</td>
+        </tr>
+    </table>
+    <h1>HOBBIES</h1>
+    <ul>
+        <li>Painting: I enjoy painting and doodling as a way to express my creativity.</li>
+        <li>Singing: I have a passion for singing and often participate in school performances</li>
+        <li>Watching movies: I love watching a good movie in my free time.</li>
+        <li>Performing arts: I enjoy participating in drama and dance performances.</li>
+        <li>Photography: I enjoy taking photos to keep memories and capture moments and aesthetics.</li>
+    </ul>
+    <h1>IMAGES</h1>
+    <img src="images/Elsa.jpeg" alt="A picture of Elsa" width="300"
+        height="300">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="images/Art.jpeg" alt="Elsa looking at wall art" width="300" height="300">
+    <h1>FAVORITE LINKS</h1>
+    <a href="https://www.pinterest.com" target="_blank">Pinterest</a><br><br><br>
+    <a href="https://www.youtube.com" target="_blank">
+        <img src="images/youtube.jpg" alt="YouTube"
+            width="200"><!-- Here the image tag with the image link is added where the hyperlink is normally present -->
+    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://www.spotify.com" target="_blank">
+        <img src="images/spotify.jpg" alt="Spotify" width="200">
+    </a>
+    <br><br>
+
+    <button id="colorBtn">Change Theme 💖</button>
+    <button id="skillBtn">Count Skills 💡</button>
+    <button id="imageBtn">Hide/Show Images 🌸</button>
+    <button id="topBtn" onclick="scrollToTop()">⬆ Top</button>
+    <button onclick="sortTable()">📊 Sort by Year</button>
+</body>
+
+</html>

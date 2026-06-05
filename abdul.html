@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul portfolio website</title>
+    <link rel="stylesheet" href="css/abdul.css">
+</head>
+<body>
+    <button id="themeBtn">Dark mode</button>
+
+    
+    <!--personal information-->
+    <h2>Short introduction</h2>
+    <p>Hello! I am Abdul Mtugani Iddi.a student of university of 
+        Dar es salaam with strong interest in technology,networking and 
+        programming.
+    </p>
+    <!--skills-->
+   <ol>
+    <div class="skill-item">
+         <h2 class="myskills">Skills</h2>
+          
+<li >programming</li>
+<p class="skill-details hidden">I have studies some language such that:
+    </p>
+     <ul>
+            <li id="html" > ---Html </li>
+            <li id="css">---Css</li>
+          <li id="c">---C</li>
+        </ul>
+
+      
+        
+         </div>
+           
+        <div class="skill-item">
+             
+ <li id="networking">networking</li>
+ <p class="skill-details hidden">   Iam having some progress in making networks in different aspect <br>
+    which guide me to be deep interested with it </p>
+    
+        </div>
+        </ol>
+         
+      
+  
+      <!--Education-->
+      <h2>Education background</h2>
+      <button onclick="sortTable()">sort by year</button>
+      
+      
+         <table border="1" id="eduTable">
+        <tr>
+             <th>Year</th>
+            <th>Institution</th>
+           
+        </tr>
+        <tr>
+           
+            <td>2012</td>
+             <td>kerege primary school</td>
+             </tr>
+        <tr>
+            <td>2019</td>
+            <td>mabwe sec school</td>
+            
+        </tr>
+        
+        
+        <tr>
+             <td>2023</td>
+            <td>minaki high school</td>
+           
+        </tr>
+        <tr>
+            <td>2025</td>
+           <td>University of Dar es salaam</td>
+        </tr>
+      </table>
+
+      
+     
+      <!--Hobbies-->
+      <p id="hobbyText">
+        <h2 class="myHobbies">Hobbies</h2>
+        
+        <ul>
+            
+                <li>football: I enjoy to playing football</li>
+                <li>Gaming: I like playing and building games</li>
+       </ul>
+       <span id="extraText">
+        I also participate in competitions and community projects.
+       </span>
+       <button id="readBtn">Read more</button>
+      </p>
+        
+        
+      
+       <!--Activities image-->
+          <h2 class="myActivities">Activities image </h2>
+       <div id="lightbox" class="hidden">
+
+             <img src="images/Williamson_Diamond_Mine,_Mwazui,_Tanzania.jpg" width="200" alt="mining activities"  class="gallery"> 
+      <span id="closeBtn">&times</span>
+           <img id="lightboxImg">
+        <!-- <br>
+      <img src="Document/images.jpeg" width="200" alt="transportation activities "  class="gallery"> -->
+
+       </div>
+
+    
+        <!--favorite Links-->
+        <div class="Favorites">
+ <h2>Favorites Links</h2>
+         <p class="link">
+           <a href="https://www.youtube.com">my Favorites youtube</a> <br>
+           <a href="https://www.facebook.com">my favorites facebook</a>
+        </p>
+        <!--image link-->
+        <p>
+ <button><a href="https://www.instagram.com"><img src="images/insta.png" width="50" alt="instgram icon"></a></button> 
+       <button><a href="https//www.x.com"><img src="images/x.png" width="50" alt="x icon"></a></button> 
+        </p>
+      
+   <!--This page shows abdul personal portfolio with customized flow-->
+  
+        </div>
+        <button id="topBtn">↑top</button>
+        <script src="js/abdul.js"></script>
+</body>
+</html>

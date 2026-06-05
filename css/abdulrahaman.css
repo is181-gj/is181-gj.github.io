@@ -1,0 +1,394 @@
+/* ---------- BODY ---------- */
+body {
+  background-color: #f0f8ff;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: #222222;
+  margin: 20px;
+  padding: 10px;
+}
+
+
+/* ---------- H1 ---------- */
+h1 {
+  text-align: center;
+  color: #ffffff;
+  background-color: #003366;
+  padding: 20px;
+  margin-bottom: 10px;
+  border: 3px solid #001a33;
+  font-size: 2rem;
+  border-radius: 10px;
+}
+
+
+/* ---------- H2 ---------- */
+h2 {
+  color: #003366;
+  background-color: #dce9f5;
+  padding: 8px 14px;
+  border-left: 5px solid #003366;
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-radius: 0 6px 6px 0;
+}
+
+
+/* ---------- PARAGRAPHS ---------- */
+p {
+  text-align: justify;
+  color: #333333;
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+
+
+/* ---------- SKILLS LIST ---------- */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 14px;
+}
+
+ul li {
+  background-color: #ffffff;
+  color: #003366;
+  font-size: 0.97rem;
+  padding: 11px 18px;
+  margin-bottom: 8px;
+  border: 1px solid #cce0f5;
+  border-left: 5px solid #003366;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+ul li:hover {
+  background-color: #dce9f5;
+  transform: translateX(8px);
+  border-left-color: #ff6600;
+}
+
+ul ul {
+  margin-top: 8px;
+  padding-left: 16px;
+}
+
+ul ul li {
+  font-size: 0.88rem;
+  border-left: 4px solid #ff6600;
+  background-color: #eaf2fb;
+}
+
+/* Skill details paragraph */
+.skill-details {
+  font-size: 0.88rem;
+  color: #555555;
+  background-color: #f0f8ff;
+  border-left: 3px solid #003366;
+  padding: 8px 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+
+/* ---------- EDUCATION TABLE ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+th {
+  background-color: #003366;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #001a33;
+  font-size: 0.95rem;
+}
+
+td {
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  color: #444444;
+  font-size: 0.95rem;
+}
+
+tr:nth-child(even) {
+  background-color: #eaf2fb;
+}
+
+tr:hover td {
+  background-color: #cce0f5;
+  color: #003366;
+}
+
+/* Sort button */
+#sort-btn {
+  background-color: #003366;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease;
+}
+
+#sort-btn:hover {
+  background-color: #0055aa;
+}
+
+
+/* ---------- HOBBIES ---------- */
+dt {
+  font-weight: bold;
+  color: #003366;
+  margin-top: 14px;
+  font-size: 1rem;
+}
+
+dd {
+  color: #555555;
+  margin-left: 20px;
+  margin-bottom: 6px;
+}
+
+/* Hobby text collapsed to 2 lines */
+.hobby-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Hobby text fully expanded */
+.hobby-text.expanded {
+  display: block;
+  overflow: visible;
+}
+
+/* Read More / Read Less button */
+.read-more-btn {
+  display: inline-block;
+  margin-top: 4px;
+  color: #003366;
+  font-weight: bold;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.read-more-btn:hover {
+  color: #ff6600;
+}
+
+
+/* ---------- IMAGE STYLING ---------- */
+img {
+  border-radius: 10px;
+  border: 3px solid #6b7fe3;
+  margin: 10px 12px 10px 14px;
+  box-shadow: 0 0 16px rgba(0, 229, 160, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  filter: grayscale(20%) brightness(0.9);
+}
+
+img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 30px rgba(0, 229, 160, 0.45);
+  filter: grayscale(0%) brightness(1.05);
+  border-color: #000000;
+}
+
+.lightbox-img {
+  cursor: pointer;
+}
+
+/* Lightbox overlay */
+#lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#lightbox-overlay img {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 10px;
+  border: 3px solid #ffffff;
+  filter: none;
+}
+
+#lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  font-size: 2.5rem;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#lightbox-close:hover {
+  color: #ff6600;
+}
+
+
+/* ---------- LINK STYLING ---------- */
+a[href*="github"] {
+  font-weight: bold;
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #003366;
+  color: rgb(232, 222, 222);
+  border-radius: 6px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+a[href*="github"]:hover {
+  background-color: #528be1;
+  font-weight: bold;
+}
+
+
+/* ---------- DARK MODE TOGGLE BUTTON ---------- */
+#mode-toggle-container {
+  text-align: right;
+  padding: 10px 10px 0 0;
+}
+
+#mode-toggle {
+  background-color: #003366;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#mode-toggle:hover {
+  background-color: #0055aa;
+}
+
+
+/* ---------- SCROLL TO TOP BUTTON ---------- */
+#scroll-top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #003366;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  z-index: 999;
+}
+
+#scroll-top-btn:hover {
+  background-color: #0055aa;
+  transform: translateY(-3px);
+}
+
+
+/* ---------- HIDDEN CLASS ---------- */
+.hidden {
+  display: none !important;
+}
+
+
+/* ---------- DARK MODE STYLES ---------- */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode h1 {
+  background-color: #1a1a2e;
+  border-color: #00e5a0;
+  color: #00e5a0;
+}
+
+body.dark-mode h2 {
+  background-color: #1e1e2e;
+  color: #00e5a0;
+  border-left-color: #00e5a0;
+}
+
+body.dark-mode p {
+  color: #b0b0b0;
+}
+
+body.dark-mode ul li {
+  background-color: #1e1e2e;
+  color: #cccccc;
+  border-color: #2a2a3e;
+  border-left-color: #00e5a0;
+}
+
+body.dark-mode table {
+  background-color: #1e1e2e;
+}
+
+body.dark-mode th {
+  background-color: #0d0d1a;
+  color: #00e5a0;
+}
+
+body.dark-mode td {
+  color: #b0b0b0;
+  border-color: #2a2a3e;
+}
+
+body.dark-mode tr:nth-child(even) {
+  background-color: #16162a;
+}
+
+body.dark-mode dt {
+  color: #00e5a0;
+}
+
+body.dark-mode dd {
+  color: #909090;
+}
+
+body.dark-mode #mode-toggle {
+  background-color: #00e5a0;
+  color: #121212;
+}
+
+body.dark-mode #sort-btn {
+  background-color: #00e5a0;
+  color: #121212;
+}
+
+body.dark-mode #scroll-top-btn {
+  background-color: #00e5a0;
+  color: #121212;
+}
+
+body.dark-mode a[href*="github"] {
+  background-color: #00e5a0;
+  color: #121212;
+}
